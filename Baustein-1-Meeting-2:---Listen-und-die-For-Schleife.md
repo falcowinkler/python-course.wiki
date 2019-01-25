@@ -135,8 +135,9 @@ Versucht, ein Python-Programm zu schreiben, welches die Pyramide
 ```
 ausgibt. Das Ganze soll in einer Schleife passieren, damit wir die höhe der Pyramide variieren können.
 ***
-Zum Wiederholen
+### Zum Wiederholen
 _Aufgabe 1_
+
 Versucht, ein Python-Programm zu schreiben, welches eine "echte" Pyramide ausgibt:
 ```
 *
@@ -154,6 +155,7 @@ Versucht, ein Python-Programm zu schreiben, welches eine "echte" Pyramide ausgib
 *
 ```
 _Aufgabe 2_
+
 Schreibt ein Programm welches euch das Muster 
 ```
 1
@@ -169,6 +171,7 @@ Schreibt ein Programm welches euch das Muster
 Auf der Konsole ausgibt. Zur Erinnerung: Mit `str(zahl_variable)` könnt ihr eine Zahl in eine Zeichenkette umwandeln. Mit `zeichenkette_variable * i` könnt ihr eine Zeichenkette i-mal wiederholen.
 
 _Aufgabe 3_
+
 Ihr seid Goldgräber im wilden Westen und bekommt eure Sieb-Inhalte per Liste übergeben, z.B. so: 
 ```python
 sieves = ["gold", "stone", "stone", "gold", "stone"]
