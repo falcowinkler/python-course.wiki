@@ -134,3 +134,43 @@ Versucht, ein Python-Programm zu schreiben, welches die Pyramide
 ... etc.
 ```
 ausgibt. Das Ganze soll in einer Schleife passieren, damit wir die höhe der Pyramide variieren können.
+***
+Zum Wiederholen
+_Aufgabe 1_
+Versucht, ein Python-Programm zu schreiben, welches eine "echte" Pyramide ausgibt:
+```
+*
+**
+***
+****
+*****
+******
+*******
+******
+*****
+****
+***
+**
+*
+```
+_Aufgabe 2_
+Schreibt ein Programm welches euch das Muster 
+```
+1
+22
+333
+4444
+55555
+666666
+7777777
+88888888
+999999999
+```
+Auf der Konsole ausgibt. Zur Erinnerung: Mit `str(zahl_variable)` könnt ihr eine Zahl in eine Zeichenkette umwandeln. Mit `zeichenkette_variable * i` könnt ihr eine Zeichenkette i-mal wiederholen.
+
+_Aufgabe 3_
+Ihr seid Goldgräber im wilden Westen und bekommt eure Sieb-Inhalte per Liste übergeben, z.B. so: 
+```python
+sieves = ["gold", "stone", "stone", "gold", "stone"]
+``` 
+Schreibt euch eine Schleife die “Gold gefunden” ausgibt, wenn mindestens einmal “gold” in der Liste vorkommt, und “kein Gold gefunden” wenn nur `"stone"`in der Liste ist.
