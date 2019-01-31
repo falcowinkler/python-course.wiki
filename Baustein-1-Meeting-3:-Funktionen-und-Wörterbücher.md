@@ -122,6 +122,8 @@ def calculate_prize(prize, versandart):
         prize += 5
     else:
         prize += 1
+    return prize
+
 
 gesamtpreis = calculate_prize(prize=12, versandart="premium")
 ```
