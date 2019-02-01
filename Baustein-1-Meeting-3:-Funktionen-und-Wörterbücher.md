@@ -214,7 +214,18 @@ while True:
     ...
 ```
 
-**Übung 2 (advanced):** Implementiert ein Number Guessing game.
+### Übungen dieser Woche 
+
+*1. Funktion* Schreibt euch eine Funktion `combat` mit den Parametern Gesundheit (`health`) eines Spielers und Schaden (`damage`) den der Spieler nimmt. Als Rückgabewert soll die Differenz zwischen `health` und `damage` zurückgeben. Ist diese Differenz allerdings negativ, soll 0 zurückgegeben werden.
+
+*2. Funktion* Die zweite Funktion soll als Parameter einen Namen als Zeichenkette in dem Format “Vorname Nachname” bekommen. Als Rückgabewert liefert sie die Initialien dieses Namens. So wird aus “Gregor Strobel” “G.S” und “Günter Jauch” “G.J”. Ist der Name kleingeschrieben sollen die Initialien trotzdem groß sein!
+
+*3. Funktion* Die dritte funktion bekommt eine Jahreszahl als Integer und gibt das Jahrhundert zurück. Merke: Das erste Jahrhundert spannt von Jahr 1 - 100, das zweite von 101 - 200 usw. Ein paar Beispiele: 
+centuryFromYear(1705)  ergibt 18
+centuryFromYear(1900)  ergibt 19
+centuryFromYear(1601)  ergibt 17
+
+**Weiterführend** Implementiert ein Number Guessing game.
 
 Definiert euch eine geheime Zahl mit beliebigem Wert. Der User soll jetzt in einer Schleife nach einer Zahl gefragt werden. Hat er richtig geraten, bricht die Schleife ab. Wenn er zu klein oder zu groß rät, bekommt er einen Hinweis und darf erneut raten. Zum Beispiel könnte eine Beispielsitzung mit dem Programm so aussehen:
 ```
