@@ -32,6 +32,132 @@ def abbrevName(name):
 def century(year):
     return ((year-1) // 100) +1
 ```
+### Mengen
+
+Mengen sind ungeordnete Sammlungen von Objekten. Sie können kein Element mehrfach enthalten:
+```python
+my_numbers = {1, 2, 3, 4, 5, 5, 6, 6}
+print(my_numbers)
+```
+
+Wie auch bei Listen und Dictionarys gibt es eine Built-in Funktion die bestimmte Objekte in Mengen umwandeln kann.
+Nochmal zur Übersicht: 
+
+list(...)
+
+dict(...)
+
+set(...)
+
+Erzeugen Listen, Wörterbücher und Mengen aus ihren Argumenten (wenn möglich).
+
+```python
+letter_set = set("A Python Tutorial")
+print(letter_set)
+meine_liste = ["A","B","C","A","B","C"]
+
+leeres_wörterbuch = dict()
+
+liste_ohne_duplikate = list(set(meine_liste))
+```
+### Objektorientierte Programmierung
+
+Zusammenhänge in der echten Welt sind sehr komplex. Computer hingegen sind eigentlich ziemlich doof: Sie können nur mit exakten Rechenregeln arbeiten und stumpf Befehle ausführen. Um die Welt "berechenbar" zu machen braucht man also immer ein Modell: Ein vereinfachtes Abbild der Wirklichkeit.
+
+Objektorientierung ist eine Möglichkeit, Zusammenhänge zu modellieren. Die Grundidee ist, jede Sache in der echten Welt als Objekt mit einem Zustand und fest definiertem Verhalten darzustellen. 
+
+Klassen sind Baupläne für Objekte. Sie beschreiben, welche Funktionalität ein konkretes Objekt hat, und welche Zustände es besitzt. Objekte sind dann konkrete Instanzen von Klassen.
+
+*Genauere Erklärung und Diskussion über OOP im Kurs*
+
+```python
+class Dog:
+
+    def __init__(self, name, age):
+        self.kontostand = 0
+        self.age = age
+        self.name = name
+
+    def sit(self):
+        print(self.name + " is now sitting.")
+
+    def roll_over(self):
+        print(self.name + " rolled over!")
+    
+    def set_age(self, new_age):
+        self.age -= new_age
+        
+        
+cooper = Dog("cooper", 5)
+cooper.roll_over()
+cooper.sit()
+cooper.set_age(6)
+```
+
+### Übung: Bankkonto
+
+ - Ein Bankkonto hat eine eindeutige ID und einen Kontostand (anfänglich 0)
+ - Man kann einen bestimmten Betrag einzahlen und auszahlen
+ - Man kann sich den aktuellen Kontostand ausgeben lassen
+
+### Übung: Piraterie
+    
+https://www.codewars.com/kata/object-oriented-piracy
+
+### Vererbung
+ - Einige Klassen haben Gemeinsamkeiten und Unterschiede
+ - Die Gemeinsamkeiten wollen wir nicht doppelt in Code ausdrücken
+ - Deshalb erstellen wir eine “Elternklasse” mit den Gemeinsamkeiten und “erben” davon.
+
+```python
+class Animal:
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def eat(self):
+        print(self.name + " isst etwas.")
+
+    def move(self):
+        print(self.name + " bewegt sich.")
+
+class Bird(Animal):
+
+    def fly(self):
+        print("Ich kann flieeeegen - " + self.name + ".")
+
+class Dog(Animal):
+
+    def bark(self):
+        print("Woof Woof")
+
+
+class Mops(Dog):
+
+    def bark(self):
+        super().bark()
+        print("fiep")
+
+class Parrot(Bird, Dog):
+
+    def __init__(self, name, age, color):
+        super().__init__(name, age)
+        self.color = color
+
+
+loewe = Animal("Löwe", 5)
+loewe.eat()
+loewe.move()
+print("-------------")
+doggie = Dog("Doggie", 7)
+doggie.bark()
+doggie.eat()
+print("-------------")
+ruffi = Mops("Ruffi", 3)
+ruffi.eat()
+ruffi.bark()
+```
 
 # Weiterführend: python lernen
 
