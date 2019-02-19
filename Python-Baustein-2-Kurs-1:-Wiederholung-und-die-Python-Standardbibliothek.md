@@ -59,3 +59,43 @@ class Container:
 mein_container = Container(10,20,30)
 print(mein_container.volumen())
 ```
+
+### Dateien
+
+Bisher wurden alle Daten in unseren Programmen gelöscht, sobald das Programm beendet wurde. (Nur die Konsolenausgabe bleibt im Notebook). 
+Um Daten zu persistieren oder einfach Informationen aus einer Datei zu lesen, gibt es in Python eine Built-In Funktion
+`open`. 
+
+Diese Funktion liefert eine Referenz auf eure Datei. Ihr könnt eine Datei im Modus `w` für 'write', `a` für 'append',  und `r` für read öffnen.
+
+Es ist dabei wichtig, eine Datei nach Verwendung immer mit `close` zu schließen. Sonst kann es zu Problemen kommen wenn die Datei erneut geöffnet wird, und es werden Ressourcen verschwendet.
+
+Die Methode `write` fügt keinen Zeilenumbruch ein, wie ihr das von `print` gewohnt seid. Ein Zeilenumbruch muss mit der sog. Escape-Sequenz `\n` manuell hinzugefügt werden.
+
+```python3
+# Schreiben in eine Datei
+
+file_object = open("kundendaten.txt", "w")
+file_object.write("Herr Meier, 42, Angestellt\nHerr Müller, 32, Selbstständig")
+file_object.close()
+
+# Lesen einer Datei
+file_object = open("kundendaten.txt", "r") # read-mode
+# Zeile für zeile in einer Schleife
+for line in file_object:
+    print(line)
+
+# Die Referenz sollte geschlossen werden, damit andere Programme
+# Wissen, dass wir die Datei nicht mehr brauchen
+file_object.close()
+```
+Die Sache mit dem `close` könnt ihr euch mit dem `with` Schlüsselwort einfacher machen. Dieses definiert einen Codeblock, nach dessen Ausführung die geöffnete Datei immer geschlossen wird.
+```python3
+with open("kundendaten.txt", "r") as file_object, open("ausgabe.txt", "a") as out:
+    for line in file_object:
+        print(line)
+```
+### Die Python Standardbibliothek
+
+Viele Dinge muss man in Python-Programmen häufiger tun, z.B. eine Datei herunterladen, einen neuen Ordner anlegen oder eine grafische Oberfläche anzeigen. Für solche Dinge die man nicht jedes mal neu "erfinden" möchte gibt es python - Bibliotheken. Bibliotheken kann man sich grob als Python Code der von anderen Entwicklern einmal geschrieben und in ein Paket verpackt wurde, und den andere Entwickler jetzt beliebig oft wiederverwenden können.
+
