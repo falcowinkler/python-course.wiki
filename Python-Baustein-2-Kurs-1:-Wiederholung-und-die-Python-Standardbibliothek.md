@@ -95,7 +95,16 @@ with open("kundendaten.txt", "r") as file_object, open("ausgabe.txt", "a") as ou
     for line in file_object:
         print(line)
 ```
+
+### Übung: Umgang mit Dateien
+
+In dieser Übung ist eine Textdatei nötig, in der ein paar Textzeilen mit Wörtern drin stehen.
+Diese Datei könnt ihr zum Beispiel mit Thonny erstellen: `New` anklicken und unter Format `text files` auswählen.
+Dann könnt ihr euch zum Beispiel den Inhalt dieser Website (oder sonst irgend einen Quatsch 😉) dort reinkopieren.
+
+Danach sollt ihr ein Python-Programm schreiben, welches die Wörter in eurer neuen Textdatei zählt.
+Dazu muss euer Python-Skript im *selben* Ordner wie die Textdatei liegen.
+
 ### Die Python Standardbibliothek
 
 Viele Dinge muss man in Python-Programmen häufiger tun, z.B. eine Datei herunterladen, einen neuen Ordner anlegen oder eine grafische Oberfläche anzeigen. Für solche Dinge die man nicht jedes mal neu "erfinden" möchte gibt es python - Bibliotheken. Bibliotheken kann man sich grob als Python Code der von anderen Entwicklern einmal geschrieben und in ein Paket verpackt wurde, und den andere Entwickler jetzt beliebig oft wiederverwenden können.
-
