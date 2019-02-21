@@ -10,7 +10,7 @@ Eigene Ideen könnt ihr auch gerne an mich senden.
 ### Wiederholung
 
 Wiederholung ist wichtig fürs erfolgreiche Lernen! 
-Deshalb findet ihr zu jedem Thema aus dem ersten Kurs eine Aufgabe.. ahem. _**Challenge**_ die eure Fähigkeiten als Code Warrior auf die Probe stellt!!
+Deshalb findet ihr zu den Themen aus dem ersten Kurs eine Aufgabe.. ahem. _**Challenge**_ die eure Fähigkeiten als Code Warrior auf die Probe stellt!!
 
 *Challenge 1:* Variablen und Datentypen, Rechnen
 
@@ -59,6 +59,44 @@ class Container:
 mein_container = Container(10,20,30)
 print(mein_container.volumen())
 ```
+
+Und jetzt die *Ultimative challenge*
+
+In dieser Aufgabe implementieren wir eine Variante des Spiels "Hangman" (in Deutsch kennt man es glaub ich unter "Galgenmännchen" oder so). Der Spiellogik ist wie folgt: Es gibt ein geheimes Wort (z.B. in Python in einer Variable geschrieben.) Der Spieler bekommt 10 Möglichkeiten Buchstaben von dem Wort aufzudecken.
+
+```
+Rate einen Buchstaben: s
+s___________
+Rate einen Buchstaben: c
+sc__________
+Rate einen Buchstaben: e
+sc____e___e_
+Rate einen Buchstaben: t
+sc____e_t_e_
+Rate einen Buchstaben: y
+sc____e_t_e_
+Rate einen Buchstaben: x
+sc____e_t_e_
+Rate einen Buchstaben: q
+sc____e_t_e_
+Rate einen Buchstaben: h
+sch___e_t_e_
+Rate einen Buchstaben: r
+sch___e_t_er
+Rate einen Buchstaben: n
+schn__e_t_er
+
+Alle Rateversuche aufgebraucht
+Rate jetzt das wort: 
+schnabeltier
+gewonnen!!
+```
+
+Ein paar Tipps dazu,
+ - Speichert euch die aufzudeckenden Buchstaben in einer Liste
+ - Zeichenketten können mit einer `for` schleife iteriert werden
+ - mit `print("mein_text",end="")` könnt ihr etwas auf die Konsole ohne Zeilenumbruch schreiben
+ - Die Anzahl der Versuche könnt ihr mit einer Klassischen Zählschleife, wie wir es schon häufig gemacht haben, abgearbeitet werden
 
 ### Dateien
 
