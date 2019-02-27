@@ -9,7 +9,7 @@ Diese Funktion liefert eine Referenz auf eure Datei. Ihr könnt eine Datei im Mo
 
 Es ist dabei wichtig, eine Datei nach Verwendung immer mit `close` zu schließen. Sonst kann es zu Problemen kommen wenn die Datei erneut geöffnet wird, und es werden Ressourcen verschwendet.
 
-Die Methode `write` fügt keinen Zeilenumbruch ein, wie ihr das von `print` gewohnt seid. Ein Zeilenumbruch muss mit der sog. Escape-Sequenz `\n` manuell hinzugefügt werden.
+Die Methode `write` fügt keinen Zeilenumbruch ein, wie ihr das von `print` gewohnt seid. Ein Zeilenumbruch muss mit der sog. [Escape-Sequenz](https://www.quackit.com/python/reference/python_3_escape_sequences.cfm) `\n` manuell hinzugefügt werden.
 
 ```python3
 # Schreiben in eine Datei
