@@ -107,7 +107,10 @@ for name in users:
     # Name wird in jedem Schleifendurchlauf durch ein Listenelement ersetzt
     print(name + " ist super")
 ```
-
+### Übung - 3 
+Deklariert euch eine Liste von Zeichenketten. Wie z.B. die `users` liste in obigem Code.
+Dann schreibt euch eine Funktion die jede Zeichenkette in der Liste in Großbuchstaben umwandelt,
+und drei Ausrufezeichen dranhängt.
 ### Übung - 3 
 Versucht die selbe Funktionalität wie mit der `for`-Schleife oben mit einer `while`-Schleife zu erreichen.
 ### Übung - 4
