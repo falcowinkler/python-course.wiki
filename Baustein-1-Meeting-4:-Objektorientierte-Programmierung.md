@@ -74,7 +74,6 @@ Klassen sind Baupläne für Objekte. Sie beschreiben, welche Funktionalität ein
 class Dog:
 
     def __init__(self, name, age):
-        self.kontostand = 0
         self.age = age
         self.name = name
 
@@ -84,14 +83,14 @@ class Dog:
     def roll_over(self):
         print(self.name + " rolled over!")
     
-    def set_age(self, new_age):
-        self.age -= new_age
-        
+    def print_age(self):
+        print(self.name + " is " + str(self.age) + " years old.")
+
         
 cooper = Dog("cooper", 5)
 cooper.roll_over()
 cooper.sit()
-cooper.set_age(6)
+cooper.print_age()
 ```
 
 ### Übung: Bankkonto
